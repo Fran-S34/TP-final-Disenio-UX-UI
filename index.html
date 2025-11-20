@@ -1,0 +1,332 @@
+<>!DOCTYPE html>
+<html lang="es">
+<head
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gloss & Glam - Servicios</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="flaticon.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <span class="logo-text-white">Gloss</span>
+                    <span class="logo-text-gold">& Glam</span>
+                </div>
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="#inicio" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About Us</a></li>
+                    <li><a href="#servicios" class="nav-link has-dropdown">Services <i class="flaticon-chevron-down"></i></a></li>
+                    <li><a href="#pricing" class="nav-link">Pricing</a></li>
+                    <li><a href="#appointment" class="nav-link">Appointment</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <button class="nav-icon" aria-label="Shopping cart">
+                        <img src="assets/icons/cart.svg" alt="cart">
+                    </button>
+                    <button class="nav-icon" aria-label="Search">
+                        <img src="assets/icons/search.svg" alt="search">
+                    </button>
+                    <a href="#signup" class="btn-signup">Sign Up</a>
+                </div>
+                <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <section id="inicio" class="hero">
+        <div class="hero-decorations">
+            <img class="decoration decoration-scissors-1" src="assets/hero/decor-scissors-1.png" alt="" aria-hidden="true">
+            <img class="decoration decoration-right" src="assets/hero/decor-right.png" alt="" aria-hidden="true">
+            <img class="decoration decoration-razor" src="assets/hero/decor-razor.png" alt="" aria-hidden="true">
+            <img class="decoration decoration-clipper" src="assets/hero/decor-clipper.png" alt="" aria-hidden="true">
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title">Services</h1>
+            <div class="hero-breadcrumb">
+                <a href="#inicio">Home</a>
+                <span class="breadcrumb-separator">•</span>
+                <span>Services</span>
+            </div>
+        </div>
+    </section>
+
+<!-- Only the Our Services section updated to use PNG icons (to copy/paste into your index.html) -->
+<section id="servicios" class="services">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title">Our Services</h2>
+            <p class="section-subtitle">Borem ipsum dolor sit amet, consectetur adipiscin elit. Nunc vulputate libero amet, consectetur adipiscin</p>
+        </div>
+
+        <div class="services-grid">
+
+            <!-- Hair Cut -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <img src="assets/icons/hair-cut.png" alt="Hair Cut icon" class="service-img">
+                </div>
+                <h3>Hair Cut</h3>
+            </div>
+
+            <!-- Shaving -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <img src="assets/icons/shaving.png" alt="Shaving icon" class="service-img">
+                </div>
+                <h3>Shaving</h3>
+            </div>
+
+            <!-- Hair Dye -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <img src="assets/icons/hair-dye.png" alt="Hair Dye icon" class="service-img">
+                </div>
+                <h3>Hair Dye</h3>
+            </div>
+
+            <!-- Facial -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <img src="assets/icons/facial.png" alt="Facial icon" class="service-img">
+                </div>
+                <h3>Facial</h3>
+            </div>
+
+            <!-- Keratin Treatment -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <img src="assets/icons/keratin.png" alt="Keratin icon" class="service-img">
+                </div>
+                <h3>Keratin Treatment</h3>
+            </div>
+
+            <!-- Hair Removal -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <img src="assets/icons/hair-removal.png" alt="Hair Removal icon" class="service-img">
+                </div>
+                <h3>Hair Removal</h3>
+            </div>
+
+            <!-- Hair Treatment -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <img src="assets/icons/hair-treatment.png" alt="Hair Treatment icon" class="service-img">
+                </div>
+                <h3>Hair Treatment</h3>
+            </div>
+
+            <!-- Wedding Package -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <img src="assets/icons/wedding.png" alt="Wedding icon" class="service-img">
+                </div>
+                <h3>Wedding Package</h3>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+    <section id="packages" class="packages">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Packages</h2>
+                <p class="section-subtitle">Choose The Option That Fits You The Best</p>
+            </div>
+            <div class="packages-grid">
+                <div class="package-card">
+                    <h4 class="package-title">Grooming Package</h4>
+                    <div class="package-price"><span class="currency">$</span>499</div>
+                    <ul class="package-features">
+                        <li>Hair Cut of Your Choice</li>
+                        <li>Beard Style / Shaving for Men</li>
+                        <li>Facial Treatment</li>
+                        <li>Hair Treatment / Keratin Treatment Suited for You</li>
+                    </ul>
+                    <a href="#" class="btn package-btn">Choose Plan</a>
+                </div>
+                <div class="package-card">
+                    <h4 class="package-title">Grooming Package</h4>
+                    <div class="package-price"><span class="currency">$</span>699</div>
+                    <ul class="package-features">
+                        <li>Hair Cut of Your Choice</li>
+                        <li>Beard Style / Shaving for Men</li>
+                        <li>Facial Treatment</li>
+                        <li>Hair Treatment / Keratin Treatment Suited for You</li>
+                    </ul>
+                    <a href="#" class="btn package-btn">Choose Plan</a>
+                </div>
+                <div class="package-card featured">
+                    <h4 class="package-title">Wedding Package</h4>
+                    <div class="package-price"><span class="currency">$</span>799</div>
+                    <ul class="package-features">
+                        <li>Hair Cut for Wedding</li>
+                        <li>Beard Style / Shaving for Men</li>
+                        <li>Facial Treatment for Wedding</li>
+                        <li>Hair Treatment / Keratin Treatment for Wedding</li>
+                    </ul>
+                    <a href="#" class="btn package-btn filled">Choose Plan</a>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- APPOINTMENT SECTION -->
+<section id="appointment" class="appointment">
+    <div class="container">
+        <div class="appointment-header">
+            <h2 class="section-title">Make An Appointment</h2>
+            <p class="section-subtitle">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+                Fusce condimentum justo sit amet dui feugiat, ut consectetur lacus consectetur.
+            </p>
+        </div>
+
+        <div class="appointment-calendar">
+            <div class="calendar-header">
+                <span class="month">June 2023</span>
+                <div class="calendar-nav">
+                    <button class="cal-btn">&lt;</button>
+                    <button class="cal-btn">&gt;</button>
+                </div>
+            </div>
+
+            <div class="calendar-grid">
+                <span>SUN</span><span>MON</span><span>TUE</span><span>WED</span>
+                <span>THU</span><span>FRI</span><span>SAT</span>
+
+                <div class="empty"></div><div class="empty"></div><div class="empty"></div>
+
+                <span>1</span><span>2</span><span>3</span><span>4</span>
+                <span>5</span><span>6</span><span>7</span><span>8</span>
+                <span>9</span><span>10</span><span class="active-day">11</span>
+
+                <span>12</span><span>13</span><span>14</span><span>15</span>
+                <span>16</span><span>17</span><span>18</span>
+
+                <span>19</span><span>20</span><span>21</span><span>22</span>
+                <span>23</span><span>24</span><span>25</span>
+
+                <span>26</span><span>27</span><span>28</span><span>29</span>
+                <span>30</span>
+            </div>
+        </div>
+
+        <h3 class="select-time">Select A Time</h3>
+
+        <div class="time-grid">
+            <button class="time-btn">8:30 am – 9:30 am</button>
+            <button class="time-btn">9:30 am – 10:30 am</button>
+            <button class="time-btn">10:30 am – 11:30 am</button>
+            <button class="time-btn">11:30 am – 12:30 pm</button>
+        </div>
+
+        <form class="appointment-form">
+            <input type="text" placeholder="Enter Your Name *">
+            <input type="email" placeholder="Enter Your Email *">
+            <input type="text" placeholder="Enter Phone Number *">
+            <select>
+                <option>Select Service</option>
+            </select>
+            <button class="btn-submit">Book Appointment</button>
+        </form>
+    </div>
+</section>
+
+<!-- STAY UPDATED SECTION -->
+<section id="newsletter" class="newsletter-section">
+    <div class="container">
+        <h2 class="newsletter-title">Stay Updated</h2>
+        <p class="newsletter-subtitle">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+            Nunc vulputate libero amet, consectetur adipiscing
+        </p>
+
+        <form class="newsletter-form">
+            <input type="email" placeholder="Enter your email">
+            <button type="submit" class="newsletter-btn">Sign Up</button>
+        </form>
+    </div>
+</section>
+
+    <footer class="footer-section">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Logo</h3>
+                    <p>Borem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis.</p>
+                    <div class="social-links">
+                        <a href="#"><img src="assets/icons/facebook.png" alt="Facebook"></a>
+                        <a href="#"><img src="assets/icons/twitter.png" alt="Twitter"></a>
+                        <a href="#"><img src="assets/icons/linkedin.png" alt="LinkedIn"></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#servicios">Hair Cut</a></li>
+                        <li><a href="#servicios">Hair Dye</a></li>
+                        <li><a href="#servicios">Shaving</a></li>
+                        <li><a href="#servicios">Facial</a></li>
+                        <li><a href="#servicios">Massage</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Related Links</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#blog">Our Blog</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                        <li><a href="#social">Social links</a></li>
+                        <li><a href="#contact">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Terms</h4>
+                    <ul>
+                        <li><a href="#terms">Terms & Conditions</a></li>
+                        <li><a href="#privacy">Privacy policy</a></li>
+                        <li><a href="#tax">Tax Forms</a></li>
+                        <li><a href="#faq">FAQs</a></li>
+                        <li><a href="#faq">FAQs</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Us</h4>
+                    <ul class="contact-info">
+                        <li>
+                            <img src="assets/icons/location.png" alt="Location" class="contact-icon">
+                            <span>Location</span>
+                            <span>523 Main Street, New York</span>
+                        </li>
+                        <li>
+                            <img src="assets/icons/phone.png" alt="Phone" class="contact-icon">
+                            <span>Mobile</span>
+                            <span>+880 1316-440504</span>
+                        </li>
+                        <li>
+                            <img src="assets/icons/email.png" alt="Email" class="contact-icon">
+                            <span>Email</span>
+                            <span>qubenext@gmail.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Copyright © 2023 CryptoVault. All Rights Reserved</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
